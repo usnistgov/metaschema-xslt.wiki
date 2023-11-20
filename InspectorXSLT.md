@@ -76,7 +76,7 @@ Currently documented in readmes, (script and XSLT) interfaces, and code comments
 
 Even the most casual feedback is welcome. Indeed casual encouragement may be more welcome than more work to do.
 
-* Email the principal developer `string-join('wendell','nist.gov'),'@')`
+* Email the principal developer w e n d e l l (dot) p i e z (at) n i s t (dot) g o v.
 * A [Discussion Board](https://github.com/usnistgov/metaschema-xslt/discussions/88) for this project hosts Q/A and freeform discussion
 * Or bug reports / feature requests are welcome on the [Issues board](../../issues) Issues board
 * Join us in [NIST Metaschema Element channel (chat)](https://app.gitter.im/#/room/#usnistgov-OSCAL_metaschema)
