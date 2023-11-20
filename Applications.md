@@ -18,11 +18,15 @@ This application should be refactored for much more general-purpose utility and 
 * [[InspectorXSLT]]
   * This is not a standards-based schema processor, but a *schema emulator*, seeking functional equivalence with schema technologies (XSD, RNG, Schematron etc.) for validating XML against rules defined by a metaschema, without a mediating schema syntax or validating parser. Instead use a stylesheet and a commodity XSLT engine. The process creates validation reports in HTML, Markdown or plain text.
 
-# Leveraging the Metaschema information set with XSLT
+# Code generation
 
-[Converter generators](../blob/develop/src/converter-gen) support convert your Metaschema-defined XML into the equivalent JSON, or the other way around.
+Leveraging the Metaschema information set with XSLT
+
+[Converter generators](../blob/develop/src/converter-gen) support converting your Metaschema-defined XML into the equivalent JSON, or the other way around.
 
 Because the converters also work dependably only on valid data, bidirectional conversion with post-process comparison also amounts to validation.
+
+Note: at time of writing, the converters have known weaknesses for example in their Markdown conversion support: use carefully.
 
 Other potential applications include XSLT or other code generators from metaschema source for
 
