@@ -27,10 +27,11 @@ At this point the Inspector XSLT becomes useful in several ways:
   - Discrepancies in reporting expose variances and bugs in the implementations as well as the data
   - Thus cross-checking is as good as checking and sometimes better
   - InspectorXSLT is intended to be a first- or second-line validator used along with other tools, if that's what you need
+- As such it is also 'full stack' - it replaces *both* schema validation and constraints validation (as might be provided via Schematron or another rules engine), and cross-checks against both.
 - Because InspectorXSLT is XSLT-based, it can be deployed across a range of platforms with consistent results
-  - Potential for settings where you can't support another technology
-  - Or need to enable end-user validation or cross-checking
-- It has features supporting certain kinds of uses and requirements, such as
+  - May work in settings where you can't support another technology
+  - Supports a wide range of workflows
+- Convenience features
   - batch processing
   - customizing reports
   - adjusting log levels and console tracebacks
@@ -40,7 +41,7 @@ The implementation provides test metaschemas for trying out its features, or dev
 
 ## How to try it
 
-In the distribution are readme files with specific directions.
+In the distribution are readme files with specific directions. For InspectorXSLT, start at directory src/schema-gen/InspectorXSLT. (xxx edit link when merged)
 
 Please feel free to provide feedback where these directions are not clear, or whether they should be moved to this wiki.
 
