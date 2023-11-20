@@ -22,11 +22,11 @@ As such an XSLT can be defined as a mapping from a Metaschema into an XSLT imple
 
 At this point the Inspector XSLT becomes useful in several ways:
 
-- Where two implementations (validation runs by different processors) agree, the agreement itself is valuable
+- As a validator of your Metaschema-based XML format
+- As a second validator. Where two implementations agree, the agreement itself is valuable
   - Reporting an error twice from two different systems is more than twice as good as reporting it once
   - Discrepancies in reporting expose variances and bugs in the implementations as well as the data
   - Thus cross-checking is as good as checking and sometimes better
-  - InspectorXSLT is intended to be a first- or second-line validator used along with other tools, if that's what you need
 - As such it is also 'full stack' - it replaces *both* schema validation and constraints validation (as might be provided via Schematron or another rules engine), and cross-checks against both.
 - Because InspectorXSLT is XSLT-based, it can be deployed across a range of platforms with consistent results
   - May work in settings where you can't support another technology
