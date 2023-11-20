@@ -76,17 +76,17 @@ Currently documented in readmes, (script and XSLT) interfaces, and code comments
 
 Even the most casual feedback is welcome. Indeed casual encouragement may be more welcome than more work to do.
 
-* Email the principal developer at w e n d e l l (at) n i s t (dot) g o v
+* Email the principal developer `string-join('wendell','nist.gov'),'@')`
 * A [Discussion Board](https://github.com/usnistgov/metaschema-xslt/discussions/88) for this project hosts Q/A and freeform discussion
 * Or bug reports / feature requests are welcome on the [Issues board](../../issues) Issues board
 * Join us in [NIST Metaschema Element channel (chat)](https://app.gitter.im/#/room/#usnistgov-OSCAL_metaschema)
 * Clone, copy, fork or reverse engineer this work (but consider contributing first)
 
-### Future directions
+## Future directions
 
-On deck to develop next might be:
+On deck next might be:
 
-- OSCAL implementation: ready-to-go InspectorXSLT for OSCAL
+- OSCAL implementation: ready-to-go InspectorXSLT for OSCAL - will go in [OSCAL XSLT repository](https://github.com/usnistgov/oscal-xslt)
 - Delivery in the browser / SaxonJS - see PoC demo at https://pages.nist.gov/oscal-tools/demos/csx/validator/
 - Proper Metapath instead of 'faking it' see [iXML Breadboard](https://github.com/usnistgov/ixml-breadboard)
 
