@@ -67,7 +67,7 @@ Currently documented in readmes, (script and XSLT) interfaces, and code comments
   * consider contributing more/better tests around more functional edges
 * If you are learning XSLT
   * Examine the generated Inspector XSLT for legibility, traceability and debuggability
-  * Does it make sense? How can it be improved for learners/transparency/assessibility?
+  * Does it make sense? How can it be improved for learners, analysts and assessors?
 * If you really need it working, and not just experimentally
   * Consider contributing to a public implementation for your Metaschema including realistic functional (test) examples
   * OSCAL InspectorXSLT goes in [OSCAL-xslt repository](https://github.com/usnistgov/oscal-xslt) - and speak up in OSCAL channels
@@ -78,9 +78,9 @@ Even the most casual feedback is welcome. Indeed casual encouragement may be mor
 
 * Email the principal developer w e n d e l l (dot) p i e z (at) n i s t (dot) g o v.
 * A [Discussion Board](../discussions/88) for this project hosts Q/A and free-form discussion
-* Or bug reports / feature requests are welcome on the [Issues board](../issues) Issues board
+* Or bug reports / feature requests are welcome on the [Issues board](../issues)
 * Join us in [NIST Metaschema Element channel (chat)](https://app.gitter.im/#/room/#usnistgov-OSCAL_metaschema)
-* Clone, copy, fork or reverse engineer this work (but consider contributing first)
+* Clone, copy, fork or reverse engineer this work, and let us know (but consider contributing first)
 
 ## Future directions
 
@@ -94,10 +94,24 @@ Let us know if these are the wrong priorities.
 
 ## Known issues and limitations
 
-* Dependencies: XSLT 3.0/XPath 3.1, Saxon 10+, hence Java/Maven or alternative Saxon distribution
-* Lots of mopup remains to be done, plus improving the generated code base for intelligibility/debuggability. Please feel free to comment wherever you think things need to be improved.
-* `allowed-values` functionality is behind current draft spec - see https://github.com/usnistgov/metaschema/pull/413
-* In use as Metapath, some complex XPaths may produce bugs in constraints implementation, as this processor supports only the 'pattern subset' of XPath for purposes of defining targets for constraints (specifically the [syntax for selection patterns](https://www.w3.org/TR/xslt-30/#pattern-syntax)). This may be a limitation compared to other prototype implementations of Metapath - although there are generally ways to rewrite any path that doesn't work to one that does.
+### Dependencies
 
+XSLT 3.0/XPath 3.1, Saxon 10+, hence Java/Maven or alternative [Saxon](https://saxonica.com) distribution.
+
+We would be very interested to see the tool running under any other [XSLT](https://www.w3.org/TR/xslt-30/) implementation.
+
+### Testing - application and generator
+
+Only functional testing and some other testing has been provided. XSpec testing for the Inspector Generator including its subordinate pipelines (etc.) is only sketched (at time of writing).
+
+### Constraints implementation
+
+Implementation of the `constraints` element set `allowed-values`, `matches`, `index-has-key` (with `index` declaration), `is-unique` and `expect` have been implemented and lightly tested. This is a promising area of work but needs testing and demonstration over realistic data sets.
+
+`allowed-values` functionality is behind current draft spec - see https://github.com/usnistgov/metaschema/pull/413
+
+### Metapath implementation
+
+In use as Metapath, some complex XPaths in metaschema inputs may produce bugs in constraints implementation, as this processor supports only the 'pattern subset' of XPath for purposes of defining targets for constraints (specifically the [syntax for selection patterns](https://www.w3.org/TR/xslt-30/#pattern-syntax)). This may be a limitation compared to other prototype implementations of Metapath - although there are generally ways to rewrite any path that doesn't work to one that does. 
 In a next-gen InspectorXSLT, full path parsing will be supported (see iXML, above) and this will become a non-issue, either because we can rewrite the paths, or refactor the approach entirely.
 
