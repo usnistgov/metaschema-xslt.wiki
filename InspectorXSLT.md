@@ -1,6 +1,12 @@
 # Inspector XSLT - a Metaschema validation engine for XML
 
+See [the Discussion topic](../discussions/88) on this initiative.
+
+Of course your feedback can also include edits to this page: [PRs](../pulls)are also welcome as a form of feedback.
+
 ## Rationale, purpose and behavior
+
+The project has both concrete goals (enabling capabilities) and abstract goals (demonstrating principles, testing hypotheses).
 
 ### Applying an XSLT to determine instance validity
 
