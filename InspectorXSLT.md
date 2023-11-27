@@ -2,7 +2,7 @@
 
 See [the Discussion topic](../discussions/88) on this initiative.
 
-Of course your feedback can also include edits to this page: [PRs](../pulls)are also welcome as a form of feedback.
+[PRs](../pulls) are also welcome as a form of feedback, including edits to this page.
 
 ## Rationale, purpose and behavior
 
