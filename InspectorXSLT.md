@@ -49,7 +49,7 @@ The implementation provides test metaschemas for trying out its features, or dev
 
 At time of writing, the distribution awaits merging and lives in a fork: https://github.com/wendellpiez/metaschema-xslt/tree/issue72-XSLT-inspectorA/src/schema-gen/InspectorXSLT
 
-It contains readme files with specific directions.
+It contains readme files with specific directions (e.g., [readme1](https://github.com/wendellpiez/metaschema-xslt/blob/issue72-XSLT-inspectorA/src/schema-gen/InspectorXSLT/readme.md) and [readme2](https://github.com/wendellpiez/metaschema-xslt/blob/issue72-XSLT-inspectorA/src/schema-gen/InspectorXSLT/testing/readme.md)).
 
 Please feel free to provide feedback where these directions are not clear, or whether they should be moved to this wiki.
 
