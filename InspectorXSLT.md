@@ -108,7 +108,11 @@ We would be very interested to see the tool running under any other [XSLT](https
 
 ### Testing - application and generator
 
-Only functional testing and some other testing has been provided. XSpec testing for the Inspector Generator including its subordinate pipelines (etc.) is only sketched (at time of writing).
+This project aims to demonstrate not only the *capability* but also the *viability* of this approach, in combination with other approaches.
+
+This necessitates that testing be intelligible, traceable and comprehensive.
+
+This effort has only started (see the `testing` directory) but results are promising. XSpec testing is in place for functional testing of an InspectorXSLT (testing against the Metaschema semantics) but also unit testing for production of that XSLT from Metaschema sources. A testing harness is provided that brings no additional dependencies beyond Saxon/XSLT 3.0 and Maven (supporting a Java runtime).
 
 ### Constraints implementation
 
